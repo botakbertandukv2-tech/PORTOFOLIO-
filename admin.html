@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080a12"><title>Reno Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <header class="admin-top"><a class="brand" href="/"><span class="brand-mark">R</span>reno<span class="dot">.</span></a><span>ADMIN CONSOLE</span><a href="/">← View website</a></header>
+    <main>
+      <section id="loginView" class="login-card">
+        <div class="login-symbol">R.</div><p class="eyebrow">PRIVATE WORKSPACE</p>
+        <h1>Admin access</h1><p class="muted">Sign in with the authorized Google account to manage your portfolio.</p>
+        <button id="googleLogin" class="primary-btn">Continue with Google <span>↗</span></button>
+        <p id="loginMessage" class="message" role="status"></p>
+      </section>
+      <section id="dashboardView" hidden>
+        <div class="welcome-row"><div><p class="eyebrow">RENO / CONTROL CENTER</p><h1>Dashboard</h1><p class="muted" id="adminEmail"></p></div><button id="logoutBtn" class="outline-btn">Sign out</button></div>
+        <div class="stats">
+          <article class="stat"><span>PROJECTS</span><strong id="projectCount">—</strong></article>
+          <article class="stat"><span>TOTAL REQUESTS</span><strong id="requestCount">—</strong></article>
+          <article class="stat"><span>NEW REQUESTS</span><strong id="newRequestCount">—</strong></article>
+        </div>
+        <nav class="tabs"><button class="tab active" data-tab="requests">Request inbox</button><button class="tab" data-tab="projects">Projects</button><button class="tab" data-tab="profile">Profile</button></nav>
+        <section id="requestsPanel" class="panel">
+          <div class="panel-heading"><div><p class="eyebrow">INCOMING MESSAGES</p><h2>Request inbox</h2></div><button id="refreshRequests" class="outline-btn">Refresh ↻</button></div>
+          <div id="requestList" class="request-list"><p class="muted">Loading requests...</p></div>
+        </section>
+        <section id="projectsPanel" class="panel" hidden>
+          <div class="panel-heading"><div><p class="eyebrow">PORTFOLIO CONTENT</p><h2>Manage projects</h2></div><button id="newProjectBtn" class="primary-btn">+ Add project</button></div>
+          <form id="projectForm" class="editor" hidden>
+            <input type="hidden" name="id">
+            <div class="form-grid"><label>Project title<input name="title" required maxlength="100"></label><label>Category<input name="category" maxlength="80" placeholder="Web app"></label>
+            <label>Short description<textarea name="description" rows="3" maxlength="1000"></textarea></label><label>Project URL<input name="project_url" type="url" placeholder="https://..."></label>
+            <label>Tags (comma separated)<input name="tags" placeholder="UI, Web, AI"></label><label>Cover / project image<input name="image" type="file" accept="image/png,image/jpeg,image/webp"></label>
+            <label class="check-label"><input name="published" type="checkbox" checked> Published on public site</label></div>
+            <div class="form-actions"><button class="primary-btn" type="submit">Save project</button><button class="outline-btn" id="cancelProject" type="button">Cancel</button></div><p class="message" id="projectMessage"></p>
+          </form>
+          <div id="projectList" class="project-list"></div>
+        </section>
+        <section id="profilePanel" class="panel" hidden>
+          <div class="panel-heading"><div><p class="eyebrow">PUBLIC IDENTITY</p><h2>Profile settings</h2></div></div>
+          <form id="profileForm" class="editor">
+            <div class="form-grid"><label>Display name<input name="display_name" required maxlength="80"></label><label>Role / headline<input name="headline" maxlength="140"></label><label>Short bio<textarea name="bio" rows="4" maxlength="1200"></textarea></label><label>Public contact email<input name="contact_email" type="email" maxlength="254"></label><label>Profile photo<input name="avatar" type="file" accept="image/png,image/jpeg,image/webp"></label></div>
+            <div id="avatarPreview" class="avatar-preview"></div><div class="form-actions"><button class="primary-btn" type="submit">Save profile</button></div><p class="message" id="profileMessage"></p>
+          </form>
+        </section>
+      </section>
+    </main>
+    <footer>RENO ADMIN · Keep your keys private.</footer>
+  </div>
+  <script type="module" src="/src/admin.js"></script>
+</body></html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080a12" />
+    <meta name="description" content="Reno — Web developer and digital creator. Explore selected projects and experiments." />
+    <title>Reno — Digital Creator & Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Reno home"><span class="brand-mark">R</span><span>reno<span class="brand-dot">.</span></span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about" data-i18n="navAbout">Tentang</a>
+        <a href="#projects" data-i18n="navProjects">Proyek</a>
+        <a href="#skills" data-i18n="navSkills">Keahlian</a>
+        <a href="#contact" data-i18n="navContact">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="admin-entry" href="/admin.html" aria-label="Admin login">Admin ↗</a>
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
+        <a class="nav-cta" href="#contact" data-i18n="sayHello">Hubungi saya <span>↗</span></a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    </header>
+
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span><span data-i18n="available">SEDANG MEMBANGUN HAL BARU</span></div>
+          <div class="profile-avatar-wrap" id="profileAvatarWrap" hidden><img id="profileAvatar" alt="Foto profil Reno"></div>
+          <p class="hero-kicker" data-i18n="hello">Halo, saya</p>
+          <h1>Reno<span class="hero-period">.</span></h1>
+          <h2 id="profileHeadline" data-i18n="heroRole">Web Developer <span class="muted-inline">&</span> Digital Creator</h2>
+          <p class="hero-description" id="profileBio" data-i18n="heroDesc">Saya merancang dan membangun pengalaman digital yang modern, interaktif, dan berkesan.</p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#projects"><span data-i18n="viewWork">Jelajahi karya</span><span>↗</span></a>
+            <a class="button button-ghost" href="#about" data-i18n="moreAbout">Kenali saya</a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="meta-label" data-i18n="based">BERBASIS DI</span><strong>Indonesia</strong></div>
+            <div><span class="meta-label" data-i18n="focus">FOKUS</span><strong>Web · AI · Creative</strong></div>
+          </div>
+        </div>
+        <div class="hero-visual" id="heroVisual">
+          <div class="visual-glow"></div>
+          <canvas id="scene" aria-label="Interactive 3D abstract object"></canvas>
+          <div class="orbit-label label-top"><span class="tiny-star">✳</span> CREATIVE / CODE</div>
+          <div class="orbit-label label-bottom">MOVE YOUR CURSOR <span>↗</span></div>
+          <div class="floating-card"><span class="card-icon">✳</span><span data-i18n="cardCaption">Ide jadi pengalaman.</span></div>
+          <div class="visual-index">01 <span>—</span> 04</div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span><span data-i18n="scroll">GULIR UNTUK MENJELAJAH</span></a>
+      </section>
+
+      <section class="about section-wrap section-pad" id="about">
+        <div class="section-heading"><span class="section-number">01 /</span><span data-i18n="aboutLabel">TENTANG SAYA</span></div>
+        <div class="about-grid">
+          <h2 data-i18n="aboutTitle">Membangun ide menjadi <em>sesuatu yang nyata.</em></h2>
+          <div class="about-text" id="aboutText">
+            <p data-i18n="aboutP1">Saya adalah kreator digital yang tertarik pada pengembangan web, teknologi AI, dan desain antarmuka. Saya suka mengeksplorasi ide lalu mengubahnya menjadi produk digital yang bisa digunakan.</p>
+            <p data-i18n="aboutP2">Bagi saya, website yang baik bukan hanya terlihat menarik — tetapi juga terasa cepat, mudah digunakan, dan punya karakter.</p>
+            <div class="about-note"><span>✳</span><span data-i18n="aboutNote">Selalu belajar. Selalu bereksperimen.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section-wrap section-pad" id="projects">
+        <div class="section-heading"><span class="section-number">02 /</span><span data-i18n="projectsLabel">KARYA PILIHAN</span></div>
+        <div class="projects-head"><h2 data-i18n="projectsTitle">Eksperimen & <em>proyek.</em></h2><p data-i18n="projectsSub">Beberapa ide digital yang sedang dan pernah saya kembangkan.</p></div>
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card project-vybe">
+            <div class="project-art art-vybe"><div class="vinyl"></div><div class="art-word">VYBE<span>.</span></div><div class="art-caption">SOUND / EXPERIENCE</div></div>
+            <div class="project-info"><div><span class="project-type">01 — MUSIC WEB APP</span><h3>VYBE MUSIC</h3></div><span class="project-arrow">↗</span></div>
+            <p data-i18n="vybeDesc">Konsep aplikasi musik dengan pengalaman visual modern, untuk eksplorasi audio online dan offline.</p>
+            <div class="tag-row"><span>UI Design</span><span>Web App</span><span>Audio</span></div>
+          </article>
+          <article class="project-card project-askara">
+            <div class="project-art art-askara"><div class="ai-orb"></div><div class="art-word">ASKARA<span> AI</span></div><div class="art-caption">THINK / CREATE / BUILD</div></div>
+            <div class="project-info"><div><span class="project-type">02 — AI APPLICATION</span><h3>ASKARA AI</h3></div><span class="project-arrow">↗</span></div>
+            <p data-i18n="askaraDesc">Konsep asisten AI serbaguna dengan fokus pada pengalaman percakapan yang simpel dan intuitif.</p>
+            <div class="tag-row"><span>Artificial Intelligence</span><span>Web</span></div>
+          </article>
+          <article class="project-card project-trace">
+            <div class="project-art art-trace"><div class="trace-frame"><span>IMG_2048.JPG</span><b>TRACEPIX</b><i>METADATA / INSIGHT</i><div class="scan-line"></div></div></div>
+            <div class="project-info"><div><span class="project-type">03 — WEB UTILITY</span><h3>TRACEPIX</h3></div><span class="project-arrow">↗</span></div>
+            <p data-i18n="traceDesc">Konsep utilitas web untuk membaca metadata gambar dan membantu memahami informasi yang tersimpan di dalam file.</p>
+            <div class="tag-row"><span>Web Utility</span><span>Metadata</span><span>Privacy</span></div>
+          </article>
+        </div>
+        <p class="project-disclaimer" data-i18n="projectNote">Catatan: kartu proyek ini adalah showcase konsep. Tambahkan tautan demo atau repositori setelah tersedia.</p>
+      </section>
+
+      <section class="skills section-wrap section-pad" id="skills">
+        <div class="section-heading"><span class="section-number">03 /</span><span data-i18n="skillsLabel">AREA EKSPLORASI</span></div>
+        <div class="skills-layout">
+          <h2 data-i18n="skillsTitle">Tools untuk <em>mewujudkan ide.</em></h2>
+          <div class="skill-list">
+            <div class="skill-item"><span>01</span><strong>HTML / CSS</strong><small data-i18n="skill1">Struktur & tampilan web</small><b>↗</b></div>
+            <div class="skill-item"><span>02</span><strong>JavaScript</strong><small data-i18n="skill2">Interaksi & logika web</small><b>↗</b></div>
+            <div class="skill-item"><span>03</span><strong>Python</strong><small data-i18n="skill3">Eksperimen & otomasi</small><b>↗</b></div>
+            <div class="skill-item"><span>04</span><strong>AI & APIs</strong><small data-i18n="skill4">Integrasi layanan digital</small><b>↗</b></div>
+            <div class="skill-item"><span>05</span><strong>3D / Motion</strong><small data-i18n="skill5">Visual interaktif & animasi</small><b>↗</b></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-wrap section-pad" id="contact">
+        <div class="section-heading"><span class="section-number">04 /</span><span data-i18n="contactLabel">TERHUBUNG</span></div>
+        <div class="contact-panel">
+          <div class="contact-orb"></div>
+          <p class="contact-kicker" data-i18n="contactKicker">PUNYA IDE MENARIK?</p>
+          <h2 data-i18n="contactTitle">Mari buat sesuatu<br><em>yang berarti.</em></h2>
+          <p data-i18n="contactDesc">Terbuka untuk obrolan, kolaborasi, dan ide kreatif berikutnya.</p>
+          <form class="request-form" id="requestForm">
+            <div class="request-fields">
+              <label><span data-i18n="formName">Nama</span><input name="name" maxlength="80" required placeholder="Nama kamu" /></label>
+              <label><span>Email / Gmail</span><input name="email" type="email" maxlength="254" required placeholder="nama@gmail.com" /></label>
+              <label><span data-i18n="formType">Jenis request</span><select name="category" required><option value="Collaboration">Collaboration</option><option value="Question">Question</option><option value="Project inquiry">Project inquiry</option><option value="Other">Other</option></select></label>
+              <label class="request-message"><span data-i18n="formMessage">Pesan</span><textarea name="message" maxlength="3000" rows="4" required placeholder="Ceritakan request kamu..."></textarea></label>
+              <input class="hp-field" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            </div>
+            <button class="button button-primary contact-button" type="submit"><span data-i18n="contactButton">Send a Request</span><span>↗</span></button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+          <div class="direct-contacts" aria-label="Kontak langsung">
+            <a class="direct-contact" href="https://wa.me/6282190593102" target="_blank" rel="noopener noreferrer">
+              <span class="direct-contact-icon" aria-hidden="true">↗</span>
+              <span><small>WHATSAPP</small><strong>+62 821-9059-3102</strong><em>Chat langsung</em></span>
+            </a>
+            <a class="direct-contact" href="mailto:cybersec.renx@gmail.com">
+              <span class="direct-contact-icon" aria-hidden="true">✉</span>
+              <span><small>GMAIL</small><strong>cybersec.renx@gmail.com</strong><em>Kirim email</em></span>
+            </a>
+          </div>
+          <span class="contact-hint" data-i18n="emailHint">Pesan akan masuk ke dashboard admin.</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-wrap">
+      <a class="brand" href="#home"><span class="brand-mark">R</span><span>reno<span class="brand-dot">.</span></span></a>
+      <span>© <span id="year"></span> RENO. <span data-i18n="rights">DIBUAT DENGAN RASA INGIN TAHU.</span></span>
+      <a href="#home" class="back-top" data-i18n="backTop">KEMBALI KE ATAS ↑</a>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
